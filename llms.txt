@@ -1,0 +1,28 @@
+# Autodesk Forma Build → Power BI 4D Dashboard Template
+
+> Power BI templates (.pbix) and a step-by-step workflow to build 4D construction dashboards (3D model + schedule + assets) from Autodesk Forma Build Assets, Forma Build Schedule, Data Connector and Data Exchange, for Revit (RVT) and IFC models. MIT licence.
+
+- Source: https://github.com/diegogonzalezcloud/autodesk-forma-build-4d-powerbi
+- Author: Diego González Pascual (https://www.linkedin.com/in/diegogonzalezpascual/). Not an official Autodesk product.
+
+## Files
+
+- templates/iBIMi_DExc_ifc_CSV_base.pbix: template for IFC models.
+- templates/iBIMi_DExc_rvt_CSV_base.pbix: template for Revit models.
+- sample-data/ADSK_RAC_RVT/: Revit basic sample project and its schedule (XML).
+- sample-data/ADSK_Snowdon_IFC/: Snowdon structural IFC and its schedule (XML).
+- docs/workflow.md: workflow explanation. docs/setup-guide.md: setup guide.
+
+## Workflow
+
+1. Upload the BIM model (RVT or IFC) to Forma / Autodesk Construction Cloud.
+2. Create assets from model elements, mapping the element ID to the asset Barcode (Revit: ElementId; IFC exported from Revit: IfcElement.Tag).
+3. Create the schedule in Forma Build and link assets to activities.
+4. Extract Assets, relationships and Schedule with the Data Connector (CSV).
+5. Create a Data Exchange of the model for 3D visualisation in Power BI.
+6. In Power BI: set the SourceFolder parameter to the CSV folder (Transform Data), load the Data Exchange with the Autodesk Data Connector for Power BI, and relate Assets.barcode to IfcElement.Tag (IFC) or Original System Id (RVT).
+7. Result: 3D model, time-based simulation, Gantt chart and asset filters in one dashboard.
+
+## Key point
+
+The dashboard depends on the ID mapping: no null IDs, matching data types, clean relationships.
