@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Autodesk Forma Build to Power BI 4D Dashboard Template"
+abstract: "Power BI templates and workflow to build 4D construction dashboards from Autodesk Forma Build Assets, Schedule and Data Exchange, for Revit and IFC models."
+authors:
+  - given-names: "Diego"
+    family-names: "González Pascual"
+repository-code: "https://github.com/diegogonzalezcloud/autodesk-forma-build-4d-powerbi"
+license: MIT
+keywords:
+  - "Autodesk Forma"
+  - "Forma Build"
+  - "Power BI"
+  - "4D BIM"
+  - "Data Exchange"
+  - "construction scheduling"
+  - "IFC"
+  - "Revit"

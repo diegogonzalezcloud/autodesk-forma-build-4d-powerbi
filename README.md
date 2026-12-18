@@ -67,8 +67,8 @@ Into a unified Power BI dashboard.
 
 * Power BI Templates:
 
-  * `/templates/PowerBI_IFC_Template.pbix`
-  * `/templates/PowerBI_RVT_Template.pbix`
+  * `/templates/iBIMi_DExc_ifc_CSV_base.pbix`
+  * `/templates/iBIMi_DExc_rvt_CSV_base.pbix`
 * Sample models (IFC + RVT)
 * Sample schedules (XML)
 * Documentation
@@ -182,13 +182,13 @@ Into a unified Power BI dashboard.
    **IFC workflow:**
 
    ```
-   /templates/PowerBI_IFC_Template.pbix
+   /templates/iBIMi_DExc_ifc_CSV_base.pbix
    ```
 
    **RVT workflow:**
 
    ```
-   /templates/PowerBI_RVT_Template.pbix
+   /templates/iBIMi_DExc_rvt_CSV_base.pbix
    ```
 
 2. Update Data Connector source:
